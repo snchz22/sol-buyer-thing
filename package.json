@@ -1,0 +1,29 @@
+{
+  "name": "pump-launcher",
+  "version": "1.0.0",
+  "description": "Interactive CLI to launch tokens on Pump.fun via Solana",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "test": "tsx src/test.ts",
+    "test:offline": "tsx src/test.ts --offline"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.98.0",
+    "@solana/spl-token": "^0.4.9",
+    "@inquirer/prompts": "^7.2.0",
+    "bs58": "^6.0.0",
+    "dotenv": "^16.4.7",
+    "form-data": "^4.0.1",
+    "axios": "^1.7.9",
+    "chalk": "^5.4.1",
+    "ora": "^8.1.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "tsx": "^4.19.2",
+    "@types/node": "^22.10.2"
+  }
+}
